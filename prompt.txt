@@ -1,0 +1,5 @@
+Bounty: Bitcoin Prediction Price Tomorrow ($2, top 1)
+Slug: u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe
+Akun 2 @wantorieta15 — entry program main.py writes one short Bitcoin price forecast to /output/entry.txt.
+Forecast (244 chars): Bitcoin closes 6 December at $48,700, 38.2% retrace of the live $59,640-$42,000 crash after $8.1B leveraged longs washed out (lands $48,738), invalidation on $50,000 rejection.
+Formula: definite call + concrete arithmetic from current levels + explicit wrong-if level, different retracement from Akun 1.
